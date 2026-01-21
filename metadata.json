@@ -1,0 +1,8 @@
+{
+  "name": "Smart Study Buddy",
+  "description": "An AI-powered personal assistant for GSEB Grade 8 students and RBI Grade B aspirants. Features dynamic routine planning, smart exam alerts, bilingual support, and a floating AI study buddy.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
